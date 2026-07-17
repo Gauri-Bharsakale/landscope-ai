@@ -1,0 +1,23 @@
+# Datasets — never committed
+demo_samples/*.tif
+demo_samples/*.png
+*.zip
+
+# Model weights (large files) — decide Git LFS later
+models/*.pth
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+
+# Outputs
+outputs/*
+!outputs/.gitkeep
